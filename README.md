@@ -8,7 +8,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-iOS%2017.0%2B%20%7C%20iPadOS%2017.0%2B-blue.svg)](https://developer.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.9-orange.svg)](https://swift.org)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-green.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-4.0.0-brightgreen.svg)](CHANGELOG.md)
 [![Build IPA](https://github.com/Heartcoolman/Tocik/actions/workflows/build-ipa.yml/badge.svg)](https://github.com/Heartcoolman/Tocik/actions/workflows/build-ipa.yml)
 
@@ -538,31 +538,7 @@ xcodebuild test -scheme Tocik -destination 'platform=iOS Simulator,name=iPhone 1
 
 ## 📄 许可证
 
-本项目采用 **MIT 许可证** - 详见 [LICENSE](LICENSE) 文件
-
-```
-MIT License
-
-Copyright (c) 2025 Tocik Team
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+本项目采用 **MITNC-1.0 许可证** - 详见 [LICENSE](LICENSE) 文件
 
 ---
 
